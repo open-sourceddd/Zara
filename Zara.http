@@ -1,0 +1,6 @@
+@Zara_HostAddress = http://localhost:5076
+
+GET {{Zara_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
